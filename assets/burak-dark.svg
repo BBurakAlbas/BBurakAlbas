@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Burak Albaş · Game Designer" style="--paper:#090909;color:#f7f7f5">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img">
 <title>Burak Albaş · Game Designer</title>
-<desc>Two banks and a recall. A throwing path from Revenant, drawn in isometric projection.</desc>
 <rect width="1200" height="250" fill="#090909"/>
 <g fill="#f7f7f5" fill-rule="evenodd" transform="translate(48 51) scale(0.78995 1.06)">
 <path transform="translate(0)" d="M0 0H42Q74 0 74 26Q74 41 60 47Q77 51 77 71Q77 100 43 100H0Z M25 20V39H39C52 39 52 20 39 20Z M25 58V80H40C55 80 55 58 40 58Z"/>
@@ -15,37 +14,82 @@
 <path transform="translate(796)" d="M0 68H25C26 77 31 82 42 82C50 82 55 79 55 73C55 68 51 66 42 63L27 59C9 54 2 45 2 29C2 10 16-2 40-2C64-2 78 10 78 31H53C52 23 48 18 39 18C32 18 27 21 27 26C27 31 31 33 40 36L54 40C73 45 80 54 80 69C80 88 67 100 47 102L46 106C55 106 59 112 59 118C59 131 43 134 27 129L29 119C39 122 45 121 45 117C45 114 39 113 33 114L36 102C14 101 1 89 0 68Z"/>
 </g>
 <text x="49" y="201" fill="#f7f7f5" font-family="Consolas, Liberation Mono, monospace" font-size="25" font-weight="bold" letter-spacing="3.5">GAME DESIGNER</text>
-<g stroke="#f7f7f5" stroke-width="1.6" fill="none" stroke-linejoin="round">
-<g opacity=".3" stroke-width="1">
-<path d="M980 70L804.8 148.84" />
-<path d="M980 70L1155.2 148.84" />
-<path d="M1000 79L824.8 157.84" />
-<path d="M960 79L1135.2 157.84" />
-<path d="M1020 88L844.8 166.84" />
-<path d="M940 88L1115.2 166.84" />
-<path d="M1040 97L864.8 175.84" />
-<path d="M920 97L1095.2 175.84" />
-<path d="M1060 106L884.8 184.84" />
-<path d="M900 106L1075.2 184.84" />
-<path d="M1080 115L904.8 193.84" />
-<path d="M880 115L1055.2 193.84" />
-<path d="M1100 124L924.8 202.84" />
-<path d="M860 124L1035.2 202.84" />
-<path d="M1120 133L944.8 211.84" />
-<path d="M840 133L1015.2 211.84" />
-<path d="M1140 142L964.8 220.84" />
-<path d="M820 142L995.2 220.84" />
+<g stroke="#f7f7f5" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<g stroke-width="1.2" opacity="0.35" stroke-dasharray="5 6"><polyline points="975,86 1135,158" />
+<polyline points="975,86 815,158" />
+<polyline points="895,122 1055,194" />
+<polyline points="1055,122 895,194" />
+<polyline points="815,158 975,230" />
+<polyline points="1135,158 975,230" />
 </g>
-<path d="M820 142L980 214L1140 142L1140 149L980 221L820 149L820 142" />
-<path d="M980 214L980 221" />
-<path d="M820 142L980 70L1140 142" opacity=".65"/>
-<path d="M820 142L820 105L980 33L1140 105L1140 142" />
-<path d="M980 33L980 70" />
-<path d="M820 105L812.8 101.76L980 26.52L1147.2 101.76L1140 105L980 33L820 105" fill="#f7f7f5"/>
-<path d="M820 149L812.8 145.76L812.8 101.76" />
-<path d="M1140 149L1147.2 145.76L1147.2 101.76" />
-<ellipse cx="924" cy="167.2" rx="20" ry="9"/><ellipse cx="924" cy="167.2" rx="10" ry="4.5" fill="#f7f7f5"/>
-<path d="M924 167.2L904.8 86.84L1079.2 97.64L1092 139.4" stroke-width="4"/>
-<circle cx="904.8" cy="86.84" r="6.5" fill="#f7f7f5"/><circle cx="1079.2" cy="97.64" r="6.5" fill="#f7f7f5"/><path stroke-width="2.5" stroke-dasharray="6 6" d="M1092 147Q1042 205 954 172"/><path fill="#f7f7f5" stroke="none" d="M943 168l17-2-5 13Z"/>
-<path d="M-9-7 4 0-9 7Z" stroke="none" fill="#f7f7f5" transform="translate(999.0 92.7) rotate(3.5)"/><path d="M-9-7 4 0-9 7Z" stroke="none" fill="#f7f7f5" transform="translate(913.4 115.4) rotate(-106.9)"/><g transform="translate(1092 139.4) rotate(36)" stroke="#090909" stroke-width="5" paint-order="stroke" fill="#f7f7f5"><path d="M-3-24H3V25H-3Z M-13-18H7Q19-18 23-26Q32-9 23 4Q18-5 7-5H-13Z" fill-rule="nonzero"/></g></g>
+<polygon points="915,63 975,90 975,140 915,113" fill="#090909" />
+<polygon points="975,90 1035,63 1035,113 975,140" fill="#090909" />
+<polygon points="975,36 1035,63 975,90 915,63" fill="#090909" />
+<g opacity="0.33" stroke-width="1.25">
+<polyline points="995,45 935,72" />
+<polyline points="1015,54 955,81" />
+<polyline points="955,45 1015,72" />
+<polyline points="935,54 995,81" />
+</g>
+<polyline points="915,69 975,96 1035,69" stroke-width="1.6"/>
+<polyline points="915,70 919.75,66.14" stroke-width="1"/>
+<polyline points="922,73.15 926.75,69.29" stroke-width="1"/>
+<polyline points="929,76.3 933.75,72.44" stroke-width="1"/>
+<polyline points="936,79.45 940.75,75.59" stroke-width="1"/>
+<polyline points="943,82.6 947.75,78.74" stroke-width="1"/>
+<polyline points="950,85.75 954.75,81.89" stroke-width="1"/>
+<polyline points="957,88.9 961.75,85.04" stroke-width="1"/>
+<polyline points="964,92.05 968.75,88.19" stroke-width="1"/>
+<polygon points="1015,76 1075,103 1075,185 1015,158" fill="#090909" />
+<polygon points="1075,103 1135,76 1135,158 1075,185" fill="#090909" />
+<polygon points="1075,49 1135,76 1075,103 1015,76" fill="#090909" />
+<g opacity="0.33" stroke-width="1.25">
+<polyline points="1095,58 1035,85" />
+<polyline points="1115,67 1055,94" />
+<polyline points="1055,58 1115,85" />
+<polyline points="1035,67 1095,94" />
+</g>
+<polyline points="1015,82 1075,109 1135,82" stroke-width="1.6"/>
+<polyline points="1015,83 1019.75,79.14" stroke-width="1"/>
+<polyline points="1022,86.15 1026.75,82.29" stroke-width="1"/>
+<polyline points="1029,89.3 1033.75,85.44" stroke-width="1"/>
+<polyline points="1036,92.45 1040.75,88.59" stroke-width="1"/>
+<polyline points="1043,95.6 1047.75,91.74" stroke-width="1"/>
+<polyline points="1050,98.75 1054.75,94.89" stroke-width="1"/>
+<polyline points="1057,101.9 1061.75,98.04" stroke-width="1"/>
+<polyline points="1064,105.05 1068.75,101.19" stroke-width="1"/>
+<polygon points="815,131 875,158 875,185 815,158" fill="#090909" />
+<polygon points="875,158 935,131 935,158 875,185" fill="#090909" />
+<polygon points="875,104 935,131 875,158 815,131" fill="#090909" />
+<g opacity="0.33" stroke-width="1.25">
+<polyline points="895,113 835,140" />
+<polyline points="915,122 855,149" />
+<polyline points="855,113 915,140" />
+<polyline points="835,122 895,149" />
+</g>
+<polyline points="815,137 875,164 935,137" stroke-width="1.6"/>
+<polyline points="815,138 819.75,134.14" stroke-width="1"/>
+<polyline points="822,141.15 826.75,137.29" stroke-width="1"/>
+<polyline points="829,144.3 833.75,140.44" stroke-width="1"/>
+<polyline points="836,147.45 840.75,143.59" stroke-width="1"/>
+<polyline points="843,150.6 847.75,146.74" stroke-width="1"/>
+<polyline points="850,153.75 854.75,149.89" stroke-width="1"/>
+<polyline points="857,156.9 861.75,153.04" stroke-width="1"/>
+<polyline points="864,160.05 868.75,156.19" stroke-width="1"/>
+<polygon points="915,162 955,180 955,221 915,203" fill="#090909" />
+<polygon points="955,180 995,162 995,203 955,221" fill="#090909" />
+<polygon points="955,144 995,162 955,180 915,162" fill="#090909" />
+<g opacity="0.33" stroke-width="1.25">
+<polyline points="975,153 935,171" />
+<polyline points="935,153 975,171" />
+</g>
+<polyline points="915,168 955,186 995,168" stroke-width="1.6"/>
+<polyline points="915,169 919.75,165.14" stroke-width="1"/>
+<polyline points="922,172.15 926.75,168.29" stroke-width="1"/>
+<polyline points="929,175.3 933.75,171.44" stroke-width="1"/>
+<polyline points="936,178.45 940.75,174.59" stroke-width="1"/>
+<polyline points="943,181.6 947.75,177.74" stroke-width="1"/>
+<ellipse cx="874" cy="130.55" rx="15" ry="6" fill="#090909"/><ellipse cx="874" cy="130.55" rx="7" ry="3" fill="#f7f7f5"/>
+<ellipse cx="1076" cy="73.75" rx="11" ry="5" fill="#090909"/><path d="M1076 73.75v-48" stroke-width="3"/><path d="M1076 25.75l30 9-30 11Z" fill="#f7f7f5"/>
+<path d="M874 123.55000000000001Q891 16 954 51" stroke-width="3.5" stroke-dasharray="7 7"/><path d="M963 56l-17-1 7-13Z" fill="#f7f7f5" stroke="none"/><ellipse cx="975" cy="63" rx="7" ry="7" stroke="none" fill="#f7f7f5"/><path d="M986 53Q1025 -4 1059 54" stroke-width="3.5" stroke-dasharray="7 7"/><path d="M1066 64l-16-8 12-8Z" stroke="none" fill="#f7f7f5"/></g>
 </svg>

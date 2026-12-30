@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="166" viewBox="0 0 704 166" role="img">
+<title>Customer patience · Pena Müzik</title>
+<rect width="704" height="166" fill="#090909"/>
+<g transform="translate(15 7) scale(.60)"><g fill="none" stroke="#f7f7f5" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><polygon points="39.4,144.6 187.4,208.6 187.4,217.6 39.4,153.6" fill="#090909" />
+<polygon points="187.4,208.6 305.8,157.4 305.8,166.4 187.4,217.6" fill="#090909" />
+<polygon points="157.8,93.4 305.8,157.4 187.4,208.6 39.4,144.6" fill="#090909" />
+<g opacity="0.33" stroke-width="1.25">
+<polyline points="194.8,109.4 76.4,160.6" />
+<polyline points="231.8,125.4 113.4,176.6" />
+<polyline points="268.8,141.4 150.4,192.6" />
+<polyline points="118.33,110.47 266.33,174.47" />
+<polyline points="78.87,127.53 226.87,191.53" />
+</g>
+<polygon points="110.44,59.68 199.24,98.08 199.24,165.08 110.44,126.68" fill="#090909" />
+<polygon points="199.24,98.08 235.87,82.24 235.87,149.24 199.24,165.08" fill="#090909" />
+<polygon points="147.07,43.84 235.87,82.24 199.24,98.08 110.44,59.68" fill="#090909" />
+<polyline points="110.44,74.68 199.24,113.08" />
+<polyline points="158.17,65.28 158.17,55.28 186.66,67.6 186.66,77.6" stroke-width="6"/>
+<circle cx="120.8" cy="71.66" r="2.9" fill="#f7f7f5" stroke="none"/><circle cx="133.38" cy="77.1" r="2.9" fill="#f7f7f5" stroke="none"/><circle cx="145.96" cy="82.54" r="2.9" fill="#f7f7f5" stroke="none"/><circle cx="158.54" cy="87.98" r="2.9" fill="#f7f7f5" stroke="none"/><circle cx="171.12" cy="93.42" r="2.9" fill="#f7f7f5" stroke="none"/><g transform="matrix(1 .432 0 1 110.44 59.68)"><rect x="6" y="21" width="77" height="40" fill="#f7f7f5" stroke="none"/><path d="M9 22v38" stroke="#090909" stroke-width="2.3"/><path d="M16 22v38" stroke="#090909" stroke-width="2.3"/><path d="M23 22v38" stroke="#090909" stroke-width="2.3"/><path d="M30 22v38" stroke="#090909" stroke-width="2.3"/><path d="M37 22v38" stroke="#090909" stroke-width="2.3"/><path d="M44 22v38" stroke="#090909" stroke-width="2.3"/><path d="M51 22v38" stroke="#090909" stroke-width="2.3"/><path d="M58 22v38" stroke="#090909" stroke-width="2.3"/><path d="M65 22v38" stroke="#090909" stroke-width="2.3"/><path d="M72 22v38" stroke="#090909" stroke-width="2.3"/><path d="M79 22v38" stroke="#090909" stroke-width="2.3"/></g><path d="M137 140C89 168 203 195 215 161" stroke-width="4.5"/><g transform="translate(213 139) rotate(25)"><path d="M-9-16C-17-14-20-35-20-43C-29-44-39-17-32-5C-25 6-43 12-43 29C-43 72 39 72 39 30C39 15 27 9 31-1C35-10 35-20 26-27C20-14 16-12 8-15Z" stroke="#090909" stroke-width="10" fill="#f7f7f5" paint-order="stroke"/><path d="M-7-92H7L10 14H-10Z" stroke="#090909" stroke-width="11" paint-order="stroke" fill="#f7f7f5"/><path d="M-7-93L-12-114Q-12-121-4-120L10-115L7-92Z" stroke="#f7f7f5" fill="#f7f7f5"/><path d="M-11 -114h-6M10 -111h4" stroke-width="4"/><path d="M-11 -106h-6M10 -103h4" stroke-width="4"/><path d="M-11 -98h-6M10 -95h4" stroke-width="4"/><path d="M-9-11V9H9V-11M-11 24H11M-12 34H12" stroke="#090909" stroke-width="4"/><path d="M0-98V32M-6-74H6M-6-55H6M-7-37H7M-7-23H7" stroke="#090909" stroke-width="2.3"/><circle cx="24" cy="33" r="3.3" fill="#090909" stroke="none"/></g><path d="M181 46V20L208 14V36" stroke-width="6"/><ellipse cx="173" cy="46" rx="10" ry="7" fill="#f7f7f5"/><ellipse cx="200" cy="37" rx="10" ry="7" fill="#f7f7f5"/></g></g>
+<text x="245" y="75" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="35" letter-spacing="-1" fill="#f7f7f5">Customer patience</text>
+<text x="246" y="113" font-family="Consolas, Liberation Mono, monospace" font-size="25" fill="#f7f7f5" opacity=".76">Pena Müzik</text>
+<path d="M637 81l26-26m-23 0h23v23" fill="none" stroke="#f7f7f5" stroke-width="4"/>
+</svg>

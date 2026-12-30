@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="704" height="166" viewBox="0 0 704 166" role="img">
+<title>Throw timing · Revenant: Soulbound</title>
+<rect width="704" height="166" fill="#090909"/>
+<g transform="translate(-412 12) scale(.54)"><g stroke="#f7f7f5" stroke-width="4.5" fill="none" stroke-linejoin="round">
+<g opacity=".3" stroke-width="2">
+<path d="M980 70L804.8 148.84" />
+<path d="M980 70L1155.2 148.84" />
+<path d="M1000 79L824.8 157.84" />
+<path d="M960 79L1135.2 157.84" />
+<path d="M1020 88L844.8 166.84" />
+<path d="M940 88L1115.2 166.84" />
+<path d="M1040 97L864.8 175.84" />
+<path d="M920 97L1095.2 175.84" />
+<path d="M1060 106L884.8 184.84" />
+<path d="M900 106L1075.2 184.84" />
+<path d="M1080 115L904.8 193.84" />
+<path d="M880 115L1055.2 193.84" />
+<path d="M1100 124L924.8 202.84" />
+<path d="M860 124L1035.2 202.84" />
+<path d="M1120 133L944.8 211.84" />
+<path d="M840 133L1015.2 211.84" />
+<path d="M1140 142L964.8 220.84" />
+<path d="M820 142L995.2 220.84" />
+</g>
+<path d="M820 142L980 214L1140 142L1140 149L980 221L820 149L820 142" />
+<path d="M980 214L980 221" />
+<path d="M820 142L980 70L1140 142" opacity=".65"/>
+<path d="M820 142L820 105L980 33L1140 105L1140 142" />
+<path d="M980 33L980 70" />
+<path d="M820 105L812.8 101.76L980 26.52L1147.2 101.76L1140 105L980 33L820 105" fill="#f7f7f5"/>
+<path d="M820 149L812.8 145.76L812.8 101.76" />
+<path d="M1140 149L1147.2 145.76L1147.2 101.76" />
+<ellipse cx="924" cy="167.2" rx="20" ry="9"/><ellipse cx="924" cy="167.2" rx="10" ry="4.5" fill="#f7f7f5"/>
+<path d="M924 167.2L904.8 86.84L1079.2 97.64L1092 139.4" stroke-width="6"/>
+<circle cx="904.8" cy="86.84" r="6.5" fill="#f7f7f5"/><circle cx="1079.2" cy="97.64" r="6.5" fill="#f7f7f5"/><path stroke-width="4" stroke-dasharray="9 9" d="M1092 147Q1042 205 954 172"/><path fill="#f7f7f5" stroke="none" d="M943 168l17-2-5 13Z"/>
+<path d="M-9-7 4 0-9 7Z" stroke="none" fill="#f7f7f5" transform="translate(999.0 92.7) rotate(3.5)"/><path d="M-9-7 4 0-9 7Z" stroke="none" fill="#f7f7f5" transform="translate(913.4 115.4) rotate(-106.9)"/><g transform="translate(1092 139.4) rotate(36) scale(1.35)" stroke="#090909" stroke-width="5" paint-order="stroke" fill="#f7f7f5"><path d="M-3-24H3V25H-3Z M-13-18H7Q19-18 23-26Q32-9 23 4Q18-5 7-5H-13Z" fill-rule="nonzero"/></g></g>
+</g>
+<text x="245" y="75" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="35" letter-spacing="-1" fill="#f7f7f5">Throw timing</text>
+<text x="246" y="113" font-family="Consolas, Liberation Mono, monospace" font-size="25" fill="#f7f7f5" opacity=".76">Revenant: Soulbound</text>
+<path d="M637 81l26-26m-23 0h23v23" fill="none" stroke="#f7f7f5" stroke-width="4"/>
+</svg>
