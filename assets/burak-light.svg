@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Burak Albaş · Game Designer" style="--paper:#f7f7f5;color:#090909">
+<title>Burak Albaş · Game Designer</title>
+<desc>Two banks and a recall. A throwing path from Revenant, drawn in isometric projection.</desc>
+<rect width="1200" height="250" fill="#f7f7f5"/>
+<g fill="#090909" fill-rule="evenodd" transform="translate(48 51) scale(0.78995 1.06)">
+<path transform="translate(0)" d="M0 0H42Q74 0 74 26Q74 41 60 47Q77 51 77 71Q77 100 43 100H0Z M25 20V39H39C52 39 52 20 39 20Z M25 58V80H40C55 80 55 58 40 58Z"/>
+<path transform="translate(82)" d="M0 0H26V63Q26 80 40 80T54 63V0H80V63Q80 102 40 102T0 63Z"/>
+<path transform="translate(166)" d="M0 0H42Q78 0 78 34Q78 55 61 63L82 100H53L36 68H26V100H0Z M26 21V47H39Q52 47 52 34T39 21Z"/>
+<path transform="translate(250)" d="M0 100L29 0H61L90 100H63L59 82H30L26 100Z M35 62H54L45 23Z"/>
+<path transform="translate(343)" d="M0 0H26V41L54 0H84L51 44L86 100H55L34 64L26 75V100H0Z"/>
+<path transform="translate(463)" d="M0 100L29 0H61L90 100H63L59 82H30L26 100Z M35 62H54L45 23Z"/>
+<path transform="translate(556)" d="M0 0H26V78H66V100H0Z"/>
+<path transform="translate(626)" d="M0 0H42Q74 0 74 26Q74 41 60 47Q77 51 77 71Q77 100 43 100H0Z M25 20V39H39C52 39 52 20 39 20Z M25 58V80H40C55 80 55 58 40 58Z"/>
+<path transform="translate(706)" d="M0 100L29 0H61L90 100H63L59 82H30L26 100Z M35 62H54L45 23Z"/>
+<path transform="translate(796)" d="M0 68H25C26 77 31 82 42 82C50 82 55 79 55 73C55 68 51 66 42 63L27 59C9 54 2 45 2 29C2 10 16-2 40-2C64-2 78 10 78 31H53C52 23 48 18 39 18C32 18 27 21 27 26C27 31 31 33 40 36L54 40C73 45 80 54 80 69C80 88 67 100 47 102L46 106C55 106 59 112 59 118C59 131 43 134 27 129L29 119C39 122 45 121 45 117C45 114 39 113 33 114L36 102C14 101 1 89 0 68Z"/>
+</g>
+<text x="49" y="201" fill="#090909" font-family="Consolas, Liberation Mono, monospace" font-size="25" font-weight="bold" letter-spacing="3.5">GAME DESIGNER</text>
+<g stroke="#090909" stroke-width="1.6" fill="none" stroke-linejoin="round">
+<g opacity=".3" stroke-width="1">
+<path d="M980 70L804.8 148.84" />
+<path d="M980 70L1155.2 148.84" />
+<path d="M1000 79L824.8 157.84" />
+<path d="M960 79L1135.2 157.84" />
+<path d="M1020 88L844.8 166.84" />
+<path d="M940 88L1115.2 166.84" />
+<path d="M1040 97L864.8 175.84" />
+<path d="M920 97L1095.2 175.84" />
+<path d="M1060 106L884.8 184.84" />
+<path d="M900 106L1075.2 184.84" />
+<path d="M1080 115L904.8 193.84" />
+<path d="M880 115L1055.2 193.84" />
+<path d="M1100 124L924.8 202.84" />
+<path d="M860 124L1035.2 202.84" />
+<path d="M1120 133L944.8 211.84" />
+<path d="M840 133L1015.2 211.84" />
+<path d="M1140 142L964.8 220.84" />
+<path d="M820 142L995.2 220.84" />
+</g>
+<path d="M820 142L980 214L1140 142L1140 149L980 221L820 149L820 142" />
+<path d="M980 214L980 221" />
+<path d="M820 142L980 70L1140 142" opacity=".65"/>
+<path d="M820 142L820 105L980 33L1140 105L1140 142" />
+<path d="M980 33L980 70" />
+<path d="M820 105L812.8 101.76L980 26.52L1147.2 101.76L1140 105L980 33L820 105" fill="#090909"/>
+<path d="M820 149L812.8 145.76L812.8 101.76" />
+<path d="M1140 149L1147.2 145.76L1147.2 101.76" />
+<ellipse cx="924" cy="167.2" rx="20" ry="9"/><ellipse cx="924" cy="167.2" rx="10" ry="4.5" fill="#090909"/>
+<path d="M924 167.2L904.8 86.84L1079.2 97.64L1092 139.4" stroke-width="4"/>
+<circle cx="904.8" cy="86.84" r="6.5" fill="#090909"/><circle cx="1079.2" cy="97.64" r="6.5" fill="#090909"/><path stroke-width="2.5" stroke-dasharray="6 6" d="M1092 147Q1042 205 954 172"/><path fill="#090909" stroke="none" d="M943 168l17-2-5 13Z"/>
+<path d="M-9-7 4 0-9 7Z" stroke="none" fill="#090909" transform="translate(999.0 92.7) rotate(3.5)"/><path d="M-9-7 4 0-9 7Z" stroke="none" fill="#090909" transform="translate(913.4 115.4) rotate(-106.9)"/><g transform="translate(1092 139.4) rotate(36)" stroke="#f7f7f5" stroke-width="5" paint-order="stroke" fill="#090909"><path d="M-3-24H3V25H-3Z M-13-18H7Q19-18 23-26Q32-9 23 4Q18-5 7-5H-13Z" fill-rule="nonzero"/></g></g>
+</svg>
